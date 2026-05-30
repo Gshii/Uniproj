@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>@ViewData["Title"] - DbWebApplication</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="~/css/reset.css">
+    <link rel="stylesheet" href="~/css/style.css">
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+</head>
+<body>
+<div class="wrapper">
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="~/images/Logo__megu.png" alt="Logo">
+            </a>
+        </div>
+        <div style="text-align: right; border-bottom: 3px solid #000000; ">
+            <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between mg" style="margin: 20px 100px 20px 20px; display: flex; align-items: center; justify-content: center;">
+                <partial name="_LoginPartial.cshtml"/>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            @RenderBody()
+        </div>
+    </main>
+    <footer class="footer">
+    <div class="container">
+        <div class="footer__top">
+            <img src="~/images/Logo__megu__footer.png" alt="">
+            <ul class="footer__list">
+                <li class="footer__list__item">
+                    <a href="#" class="footer__link">
+                        Основний сайт університету
+                    </a>
+                </li>
+                <li class="footer__list__item">
+                    <a href="#" class="footer__link">
+                        Контакти
+                    </a>
+                </li>
+                <li class="footer__list__item">
+                    <a href="#" class="footer__link">
+                        Платіжні реквізити МЕГУ
+                    </a>
+                </li>
+                <li class="footer__list__item">
+                    <a href="#" class="footer__link">
+                        Електронні пошта
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+</div>
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="~/js/swiper.js" asp-append-version="true"></script>
+<script src="~/js/main.js"></script>
+@await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

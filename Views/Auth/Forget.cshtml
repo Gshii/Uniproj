@@ -1,0 +1,21 @@
+﻿@model DbWebApplication.ViewModels.ForgetViewModel
+
+<h3 class="role">Відновлення паролю</h3>
+<form id="forget__form" asp-action="Forget" type="post">
+    <div class="input-control">
+        <label asp-for="Email"></label>
+        <input id="email__login" asp-for="Email" class="form-control" value="@ViewBag.Email" readonly />
+        <span asp-validation-for="Email" class="text-danger error"></span>
+    </div>
+    <div class="input-control">
+        <label asp-for="Password"></label>
+        <input id="password__login" asp-for="Password" class="form-control" type="password" placeholder="Пароль"/>
+        <i class="fa-regular fa-eye" id="show__password"></i>
+        <span asp-validation-for="Password" class="text-danger error"></span>
+    </div>
+    <div class="btn__con">
+        <button class="forget__btn" type="submit">
+            Змінити пароль
+        </button>
+    </div>
+</form>

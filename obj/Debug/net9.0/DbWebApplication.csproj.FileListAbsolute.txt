@@ -1,0 +1,857 @@
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\BCrypt.Net-Next.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\appsettings.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.staticwebassets.runtime.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.staticwebassets.endpoints.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.exe
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.deps.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.runtimeconfig.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.pdb
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Humanizer.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Security.Cryptography.Xml.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zxing.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ZXing.Windows.Compatibility.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.csproj.AssemblyReference.cache
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.AssemblyInfoInputs.cache
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.AssemblyInfo.cs
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.csproj.CoreCompileInputs.cache
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.RazorAssemblyInfo.cache
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.RazorAssemblyInfo.cs
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.sourcelink.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\scopedcss\bundle\DbWebApplication.styles.css
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\scopedcss\projectbundle\DbWebApplication.bundle.scp.css
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ofa40bqe71-o84wqeh1og.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\14ipv7q33s-agp80tu62r.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\rh65p086id-st1cbwfwo5.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\eb27mqwgz2-unj9p35syc.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\9glsckmvxo-5vj65cig9w.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\hh8ihyobdx-q2ku51ktnl.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\bww8ud00yd-2q4vfeazbq.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\edcrak57d7-n1oizzvkh6.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\sf8kf2lula-o371a8zbv2.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\3tzsqhslk9-7na4sro3qu.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\oxk5o6czdw-jeal3x0ldm.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\k8b25g0zwc-f8imaxxbri.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\8axix7wldr-okkk44j0xs.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\d5z9sfpxbi-0wve5yxp74.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\u8428c4e9i-cwzlr5n8x4.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tg53r17ghy-npxfuf8dg6.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\nlrl0f3xs3-wmug9u23qg.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\1fc4q00scq-tey0rigmnh.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\8xykfy6qmd-j75batdsum.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\vsrbd71spn-16095smhkz.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\cynp17w084-vy0bq9ydhf.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\7o8oyvng68-b4skse8du6.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\h9vwtoirpy-ab1c3rmv7g.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\o5k23vqhrk-u3xrusw2ol.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\iznc766avz-56d2bn4wt9.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ns4583i71s-mpyigms19s.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\47012z8l2l-73kdqttayv.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\4vzefxwp2m-bpk8xqwxhs.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\bh4v3mdph9-8inm30yfxf.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\l186vlgaag-ve6x09088i.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\rsc7qacj1u-4gxs3k148c.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\z408qb6q7a-9b9oa1qrmt.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\qfr28sqcy1-fctod5rc9n.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\0k1i85ntyh-l2av4jpuoj.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\xa379ftczi-kbynt5jhd9.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\lr5hmrr0j7-25iw1kog22.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ivy2s9gwh5-c2nslu3uf3.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\higufxz8op-m39kt2b5c9.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\s3tglgz8hr-2lgwfvgpvi.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\vw9sls9bhj-um2aeqy4ik.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ym8tkpcl2i-wsezl0heh6.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\zzna4nrm5w-o4kw7cc6tf.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\igscs4x0yk-6ukhryfubh.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\zap00c0tb5-zwph15dxgs.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\pogzkicjpz-u33ctipx7g.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\362sl0bktu-47otxtyo56.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\vov7uhd1ha-4v8eqarkd7.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ypthv7q62w-ay5nd8zt9x.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\t6e3b82hrf-9oaff4kq20.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\uocis9wxbx-pzqfkb6aqo.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\2tikzqlmtu-b7iojwaux1.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tpsq5dibur-fwhahm2icz.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\t0qo7o574p-dd6z7egasc.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\b9lhb08218-5pze98is44.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\3a3q4b9i68-shjcf1pm1r.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\o7x0uqlir5-61n19gt1b8.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\boefd1gxsq-9qkspgdy9d.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\d6nqr3crtb-votlwo16z7.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\owitu8v2t6-do207mh0cc.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\3q95ijnp6h-ebfuc9jy67.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\kklm9ij1u1-i2dln4xpzv.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\loey6jsqg6-8644hqowuw.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\zc7rocmdfa-6zmzzobibi.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\n2272god9e-eyq5hfbcp8.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\6qr6440o5h-otw8f94dcy.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\kgbh0jwq8f-80mybfxhfs.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\39d5gpg8df-nakmwdwsxp.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\91iphxt7a5-st1cbwfwo5.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\l1hniq62xl-5p029spbuu.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\7a3h03nf46-5vj65cig9w.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\mxqyc2oxtp-e6q6xbwqzk.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\fshrpunn99-2q4vfeazbq.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\u3e5kb95hj-dy6jgresuo.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\k4wml1pus2-o371a8zbv2.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\gqmdmc8mmw-mk8rdyw69w.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\59qcsq885v-jeal3x0ldm.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\0appueuule-z7kmom2977.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tfy9ypun2u-okkk44j0xs.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\cnh4caacfz-97yrjpyf9r.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\yorhl6yy74-cwzlr5n8x4.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\zl2nheigdu-y53cy5s2zj.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\dr2gtsxqaf-wmug9u23qg.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\4fudmm4wf6-z9shlbduue.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ra1t0qbget-j75batdsum.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\flmbvi9qqw-2yn17lgxub.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\nxoh4ts6a7-vy0bq9ydhf.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\mal6kehyq2-ophe14yye5.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\goobdbgouu-ab1c3rmv7g.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\6ihpp69cpx-ik6i2hrs65.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\jxv2actcgn-56d2bn4wt9.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ygj7b6aqc9-ozu22stjof.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\srfu4kcyen-73kdqttayv.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\xezv6kur22-6gzpyzhau4.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\0ovskf89f9-8inm30yfxf.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\0d8lpk4cz0-gjcw7pocpk.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\6i3ntx8dj2-4gxs3k148c.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\rk3u3glj0r-6l4ir0ityv.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\uta8n5jfga-fctod5rc9n.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ihtqshazoq-f6zq8v6eb3.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\u27cvzpbbk-kbynt5jhd9.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\x98mwrw3vz-89qbw8ngem.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\w9ntqpzk3s-c2nslu3uf3.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\7zt9qfirwe-n5w6o92d9r.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\21mnzg2eza-2lgwfvgpvi.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\i4o49t6usj-jqwzsa9uv6.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\67g7i68a2x-wsezl0heh6.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\2b213p2erq-1piudyfv7h.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\1ef67lfvi4-6ukhryfubh.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\jdvkaucdn6-4908xmbfjr.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\iqfq96xybr-u33ctipx7g.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\96alei8mx6-03hjc8e09r.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\6s4olce42x-48y08845bh.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\obndjqy2lt-356vix0kms.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\027n2lq1ig-ay5nd8zt9x.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\al01jnpsad-9oaff4kq20.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\jhdvdv5bgj-6d0lkjaslc.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\9cpjxypyrl-l1zq2mitth.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\8ijca6eohf-x0q3zqp4vz.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\7tg0wvsfsl-7s2n0ol71w.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\evgz2v8m2k-ehgnz7f14e.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\kxxw4tk8v3-5pze98is44.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\jvf2shnejf-mlv21k5csn.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\36wi1aaled-18jn7x1wvs.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\1gfnz139wo-18jn7x1wvs.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.DbWebApplication.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.DbWebApplication.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.build.DbWebApplication.props
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.DbWebApplication.props
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.DbWebApplication.props
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApp.3BED7629.Up2Date
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\refint\DbWebApplication.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.pdb
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.genruntimeconfig.cache
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\ref\DbWebApplication.dll
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\g0nrbql761-96lgrw7nz0.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tomgztbjms-8xn0ckgucf.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\339jm1umiv-yd6obaqv1i.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\5ixrq4ox9x-5ekvmy5vpd.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tzr56wq5fv-iyd7o6v1j9.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\8pla2sto0e-xy36rpt26d.gz
+C:\Users\popug\my space\ASPLessons\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\1b6yd803kr-cm6yapk1rs.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\appsettings.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.staticwebassets.endpoints.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.staticwebassets.runtime.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.exe
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.deps.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.runtimeconfig.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\DbWebApplication.pdb
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\BCrypt.Net-Next.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Humanizer.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Security.Cryptography.Xml.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zxing.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ZXing.Windows.Compatibility.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.csproj.AssemblyReference.cache
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.AssemblyInfoInputs.cache
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.AssemblyInfo.cs
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.csproj.CoreCompileInputs.cache
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.RazorAssemblyInfo.cache
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.RazorAssemblyInfo.cs
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\scopedcss\bundle\DbWebApplication.styles.css
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\scopedcss\projectbundle\DbWebApplication.bundle.scp.css
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ofa40bqe71-o84wqeh1og.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\14ipv7q33s-agp80tu62r.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\rh65p086id-st1cbwfwo5.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\eb27mqwgz2-unj9p35syc.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\9glsckmvxo-5vj65cig9w.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\hh8ihyobdx-q2ku51ktnl.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\bww8ud00yd-2q4vfeazbq.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\edcrak57d7-n1oizzvkh6.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\sf8kf2lula-o371a8zbv2.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\3tzsqhslk9-7na4sro3qu.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\oxk5o6czdw-jeal3x0ldm.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\k8b25g0zwc-f8imaxxbri.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\8axix7wldr-okkk44j0xs.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\d5z9sfpxbi-0wve5yxp74.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\u8428c4e9i-cwzlr5n8x4.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tg53r17ghy-npxfuf8dg6.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\nlrl0f3xs3-wmug9u23qg.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\1fc4q00scq-tey0rigmnh.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\8xykfy6qmd-j75batdsum.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\vsrbd71spn-16095smhkz.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\cynp17w084-vy0bq9ydhf.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\7o8oyvng68-b4skse8du6.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\h9vwtoirpy-ab1c3rmv7g.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\o5k23vqhrk-u3xrusw2ol.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\iznc766avz-56d2bn4wt9.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ns4583i71s-mpyigms19s.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\47012z8l2l-73kdqttayv.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\4vzefxwp2m-bpk8xqwxhs.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\bh4v3mdph9-8inm30yfxf.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\l186vlgaag-ve6x09088i.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\rsc7qacj1u-4gxs3k148c.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\z408qb6q7a-9b9oa1qrmt.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\qfr28sqcy1-fctod5rc9n.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\0k1i85ntyh-l2av4jpuoj.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\xa379ftczi-kbynt5jhd9.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\lr5hmrr0j7-25iw1kog22.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ivy2s9gwh5-c2nslu3uf3.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\higufxz8op-m39kt2b5c9.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\s3tglgz8hr-2lgwfvgpvi.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\vw9sls9bhj-um2aeqy4ik.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ym8tkpcl2i-wsezl0heh6.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\zzna4nrm5w-o4kw7cc6tf.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\igscs4x0yk-6ukhryfubh.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\zap00c0tb5-zwph15dxgs.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\pogzkicjpz-u33ctipx7g.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\362sl0bktu-47otxtyo56.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\vov7uhd1ha-4v8eqarkd7.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ypthv7q62w-ay5nd8zt9x.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\t6e3b82hrf-9oaff4kq20.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\uocis9wxbx-pzqfkb6aqo.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\2tikzqlmtu-b7iojwaux1.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tpsq5dibur-fwhahm2icz.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\t0qo7o574p-dd6z7egasc.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\b9lhb08218-5pze98is44.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\3a3q4b9i68-shjcf1pm1r.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\8pla2sto0e-xy36rpt26d.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\o7x0uqlir5-61n19gt1b8.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\boefd1gxsq-9qkspgdy9d.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\d6nqr3crtb-votlwo16z7.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\owitu8v2t6-do207mh0cc.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\3q95ijnp6h-ebfuc9jy67.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tomgztbjms-8xn0ckgucf.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\339jm1umiv-yd6obaqv1i.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\5ixrq4ox9x-5ekvmy5vpd.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tzr56wq5fv-iyd7o6v1j9.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\kklm9ij1u1-i2dln4xpzv.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\loey6jsqg6-8644hqowuw.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\zc7rocmdfa-6zmzzobibi.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\n2272god9e-eyq5hfbcp8.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\6qr6440o5h-otw8f94dcy.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\kgbh0jwq8f-80mybfxhfs.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\1b6yd803kr-cm6yapk1rs.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\g0nrbql761-96lgrw7nz0.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\39d5gpg8df-nakmwdwsxp.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\91iphxt7a5-st1cbwfwo5.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\l1hniq62xl-5p029spbuu.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\7a3h03nf46-5vj65cig9w.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\mxqyc2oxtp-e6q6xbwqzk.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\fshrpunn99-2q4vfeazbq.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\u3e5kb95hj-dy6jgresuo.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\k4wml1pus2-o371a8zbv2.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\gqmdmc8mmw-mk8rdyw69w.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\59qcsq885v-jeal3x0ldm.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\0appueuule-z7kmom2977.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\tfy9ypun2u-okkk44j0xs.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\cnh4caacfz-97yrjpyf9r.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\yorhl6yy74-cwzlr5n8x4.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\zl2nheigdu-y53cy5s2zj.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\dr2gtsxqaf-wmug9u23qg.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\4fudmm4wf6-z9shlbduue.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ra1t0qbget-j75batdsum.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\flmbvi9qqw-2yn17lgxub.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\nxoh4ts6a7-vy0bq9ydhf.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\mal6kehyq2-ophe14yye5.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\goobdbgouu-ab1c3rmv7g.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\6ihpp69cpx-ik6i2hrs65.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\jxv2actcgn-56d2bn4wt9.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ygj7b6aqc9-ozu22stjof.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\srfu4kcyen-73kdqttayv.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\xezv6kur22-6gzpyzhau4.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\0ovskf89f9-8inm30yfxf.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\0d8lpk4cz0-gjcw7pocpk.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\6i3ntx8dj2-4gxs3k148c.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\rk3u3glj0r-6l4ir0ityv.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\uta8n5jfga-fctod5rc9n.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\ihtqshazoq-f6zq8v6eb3.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\u27cvzpbbk-kbynt5jhd9.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\x98mwrw3vz-89qbw8ngem.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\w9ntqpzk3s-c2nslu3uf3.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\7zt9qfirwe-n5w6o92d9r.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\21mnzg2eza-2lgwfvgpvi.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\i4o49t6usj-jqwzsa9uv6.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\67g7i68a2x-wsezl0heh6.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\2b213p2erq-1piudyfv7h.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\1ef67lfvi4-6ukhryfubh.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\jdvkaucdn6-4908xmbfjr.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\iqfq96xybr-u33ctipx7g.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\96alei8mx6-03hjc8e09r.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\6s4olce42x-48y08845bh.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\obndjqy2lt-356vix0kms.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\027n2lq1ig-ay5nd8zt9x.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\al01jnpsad-9oaff4kq20.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\jhdvdv5bgj-6d0lkjaslc.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\9cpjxypyrl-l1zq2mitth.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\8ijca6eohf-x0q3zqp4vz.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\7tg0wvsfsl-7s2n0ol71w.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\evgz2v8m2k-ehgnz7f14e.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\kxxw4tk8v3-5pze98is44.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\jvf2shnejf-mlv21k5csn.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\36wi1aaled-18jn7x1wvs.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\compressed\1gfnz139wo-18jn7x1wvs.gz
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.DbWebApplication.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.DbWebApplication.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.build.DbWebApplication.props
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.DbWebApplication.props
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.DbWebApplication.props
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApp.3BED7629.Up2Date
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\refint\DbWebApplication.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.pdb
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.genruntimeconfig.cache
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\ref\DbWebApplication.dll
