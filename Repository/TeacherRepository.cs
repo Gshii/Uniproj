@@ -71,6 +71,8 @@ public class TeacherRepository(AppDbContext context) : ITeacherRepository
     public async Task<List<SessionSubjects>> GetTeacherSessionSubjects(int teacherId)
     {
         var subjects = await context.SessionSubjects
+            .Include(s => s.Session)
+            .ThenInclude(s => s.Specialty)
             .Where(s => s.TeacherId == teacherId)
             .ToListAsync();
 

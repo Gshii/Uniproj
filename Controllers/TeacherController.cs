@@ -46,6 +46,7 @@ public class TeacherController(ISubjectService subjectService, ISessionSubjectRe
     [HttpGet("vidomists")]
     public async Task<IActionResult> Vidomists(int teacherId) 
     {
+        ViewBag.teacherId = teacherId;
         var sessionSubjects = await teacherRepository.GetTeacherSessionSubjects(teacherId);
         return View(sessionSubjects);
     }
@@ -124,7 +125,7 @@ public class TeacherController(ISubjectService subjectService, ISessionSubjectRe
         };
         
         
-        var kurs = (int)Math.Log2(subject.Session.SemesterNumber);
+        var kurs = (subject.Session.SemesterNumber + 1) / 2;
         
         var vm = new VidomistTypeViewModel
         {
@@ -163,8 +164,13 @@ public class TeacherController(ISubjectService subjectService, ISessionSubjectRe
         
         foreach (var studentGrade in model.StudentGrades)
         {
+            if (!studentGrade.Grade.HasValue)
+            {
+                continue;
+            }
+
             await sessionService.SetGradeAsync(model.SessionId,studentGrade.StudentId,
-                model.SessionSubjectId, studentGrade.Grade);
+                model.SessionSubjectId, studentGrade.Grade.Value);
         }
         
         return RedirectToAction("Vidomists", "Teacher");

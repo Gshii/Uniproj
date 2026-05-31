@@ -116,6 +116,11 @@ public class AuthService(
     {
         var token = "";
         var user = await userRepository.GetUserByEmail(email);
+        if (user == null)
+        {
+            return token;
+        }
+
         var result = passwordHasher.Verify(password, user.Password);
         if (result)
         {
@@ -130,7 +135,7 @@ public class AuthService(
         var user = await GetUserByQrToken(qrToken);
         if (user == null)
         {
-            throw new Exception("No such user or token expired.");
+            return "";
         }
         var token = jwtProvider.Created(user);
         return token;
@@ -147,9 +152,13 @@ public class AuthService(
         await userRepository.UpdateOneProperty(user.Id, s => s.TokenDateExpired, time);
     }
 
-    private async Task<AppUserModel> GetUserByQrToken(string token)
+    private async Task<AppUserModel?> GetUserByQrToken(string token)
     {
-        Guid userToken = Guid.Parse(token);
+        if (!Guid.TryParse(token, out var userToken))
+        {
+            return null;
+        }
+
         return await context.AppUsers.FirstOrDefaultAsync(s =>
             s.QrCodeToken == userToken && s.TokenDateExpired >= DateTime.Now);
     }
@@ -196,7 +205,7 @@ public class AuthService(
         
         var createdTeacher = await teacherRepository.GetByAppUserIdAsync(createdUser.Id);
         
-        createdUser.StudentId = createdTeacher.Id;
+        createdUser.TeacherId = createdTeacher.Id;
         
         await userRepository.Update(createdUser);
     }

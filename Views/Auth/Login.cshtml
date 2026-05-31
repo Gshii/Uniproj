@@ -2,6 +2,7 @@
 @model DbWebApplication.ViewModels.Requests.LoginRequests
 
 <form class="form__login" asp-action="Login" asp-controller="Auth" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger error"></div>
 
     <div class="input-control">
         <label asp-for="Email"></label>

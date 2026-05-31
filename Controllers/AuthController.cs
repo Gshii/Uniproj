@@ -37,6 +37,12 @@ public class AuthController(
         else
         {
             var token = await authService.Login(request.Email, request.Password);
+            if (token.IsNullOrEmpty())
+            {
+                ModelState.AddModelError(string.Empty, "Неправильний email або пароль.");
+                return View(request);
+            }
+
             HttpContext.Response.Cookies.Append("tastkook", token);
         
             return RedirectToAction("Redirect");
@@ -72,6 +78,7 @@ public class AuthController(
         return RedirectToAction("Redirect");
     }
     
+    [AuthorizeByRole(Role.Admin)]
     [HttpPost("GenerateQrCode")]
     public async Task<IActionResult> GenerateQrCode(int id)
     {

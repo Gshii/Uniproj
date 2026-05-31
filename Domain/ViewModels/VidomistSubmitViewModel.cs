@@ -13,5 +13,5 @@ public class VidomistSubmitViewModel
 public class StudentGradeViewModel
 {
     public int StudentId { get; set; }
-    public int Grade { get; set; }
+    public int? Grade { get; set; }
 }

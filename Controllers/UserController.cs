@@ -1,10 +1,12 @@
 ﻿using DbWebApplication.Enum;
+using DbWebApplication.Extensions;
 using DbWebApplication.Interfaces.IServices;
 using Microsoft.AspNetCore.Mvc;
 
 namespace DbWebApplication.Controllers;
 
 [Route("user")]
+[AuthorizeByRole(Role.Admin)]
 public class UserController(
         IUserService service)
     : Controller

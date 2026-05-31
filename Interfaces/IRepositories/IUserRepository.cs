@@ -18,5 +18,5 @@ public interface IUserRepository
     Task<AppUserModel?> GetUserByEmail(string email);
     Task<AppUserModel?> GetUserByStudentId(int id);
     Task AddQrTokenToStudentAsync(AppUserModel user);
-    Task<AppUserModel> GetStudentByQrToken(string token);
+    Task<AppUserModel?> GetStudentByQrToken(string token);
 }

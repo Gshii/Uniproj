@@ -27,6 +27,7 @@ public class UserRepository(AppDbContext context) : IUserRepository
                 .SetProperty(p => p.Email, userModel.Email)
                 .SetProperty(p => p.PhoneNumber, userModel.PhoneNumber)
                 .SetProperty(p => p.StudentId, userModel.StudentId)
+                .SetProperty(p => p.TeacherId, userModel.TeacherId)
                 .SetProperty(p => p.Role, userModel.Role)
                 .SetProperty(p => p.QrCodeToken, userModel.QrCodeToken)
                 .SetProperty(p => p.TokenDateExpired, userModel.TokenDateExpired)
@@ -50,6 +51,25 @@ public class UserRepository(AppDbContext context) : IUserRepository
             .Include(u => u.Student)
             .Include(u => u.TeacherModel)
             .FirstOrDefaultAsync(u => u.Id == id);
+
+        if (user == null)
+        {
+            return;
+        }
+
+        var teacherId = user.TeacherModel?.Id ?? user.TeacherId;
+        if (teacherId.HasValue)
+        {
+            await context.Subjects
+                .Where(s => s.TeacherId == teacherId.Value)
+                .ExecuteUpdateAsync(set => set
+                    .SetProperty(s => s.TeacherId, (int?)null));
+
+            await context.SessionSubjects
+                .Where(s => s.TeacherId == teacherId.Value)
+                .ExecuteUpdateAsync(set => set
+                    .SetProperty(s => s.TeacherId, (int?)null));
+        }
 
         context.AppUsers.Remove(user);
         await context.SaveChangesAsync();
@@ -106,9 +126,13 @@ public class UserRepository(AppDbContext context) : IUserRepository
         await context.SaveChangesAsync();
     }
 
-    public async Task<AppUserModel> GetStudentByQrToken(string token)
+    public async Task<AppUserModel?> GetStudentByQrToken(string token)
     {
-        Guid studentToken = Guid.Parse(token);
+        if (!Guid.TryParse(token, out var studentToken))
+        {
+            return null;
+        }
+
         return await context.AppUsers.FirstOrDefaultAsync(s =>
             s.QrCodeToken == studentToken && s.TokenDateExpired >= DateTime.Now);
     }

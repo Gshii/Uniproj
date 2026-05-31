@@ -855,3 +855,4 @@ C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApp
 C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.pdb
 C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.genruntimeconfig.cache
 C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\ref\DbWebApplication.dll
+C:\Users\popug\my space\ASPLessons\Нова папка\DbWebApplication\DbWebApplication\obj\Debug\net9.0\DbWebApplication.sourcelink.json
